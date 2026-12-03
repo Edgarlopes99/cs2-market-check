@@ -1,9 +1,9 @@
 {
-  "ultimo_snapshot_ok": "2026-12-01",
-  "gravado_em_utc": "2026-12-01T20:28:39.380410+00:00",
-  "n_itens_skinport": 37597,
-  "n_itens_steam": 3,
+  "ultimo_snapshot_ok": "2026-12-03",
+  "gravado_em_utc": "2026-12-03T01:25:06.561047+00:00",
+  "n_itens_skinport": 37619,
+  "n_itens_steam": 0,
   "avisos": [
-    "A Steam não respondeu para 39 caixas hoje (bloqueio de IP ou item sem dados)."
+    "A Steam não respondeu para 42 caixas hoje (bloqueio de IP ou item sem dados)."
   ]
 }
